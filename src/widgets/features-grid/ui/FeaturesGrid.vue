@@ -56,6 +56,15 @@ const features: Feature[] = [
 
 <template>
   <section id="features" class="mx-auto max-w-6xl scroll-mt-24 px-6 py-16 sm:py-20">
+    <div class="mb-10 text-center">
+      <h2 class="text-2xl font-bold tracking-tight sm:text-3xl">
+        Everything you need, already wired
+      </h2>
+      <p class="mx-auto mt-3 max-w-2xl text-slate-600 dark:text-slate-400">
+        A curated set of tools and conventions so you can start building the product, not the setup.
+      </p>
+    </div>
+
     <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
       <FeatureCard v-for="feature in features" :key="feature.title" :feature="feature" />
     </div>
