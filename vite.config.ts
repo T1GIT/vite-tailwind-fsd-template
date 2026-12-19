@@ -59,11 +59,6 @@ export default defineConfig({
     // LIB
     [
       vue({
-        template: {
-          compilerOptions: {
-
-          }
-        },
         features: {
           propsDestructure: false,
           vapor: true,

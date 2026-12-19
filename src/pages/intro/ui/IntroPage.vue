@@ -9,9 +9,9 @@ import { QuickStart } from '@/widgets/quick-start'
 <template>
   <div class="min-h-screen bg-white text-slate-900 antialiased transition-colors dark:bg-slate-950 dark:text-slate-100">
     <div class="pointer-events-none fixed inset-0 -z-10 overflow-hidden">
-      <div class="animate-float absolute top-0 left-1/2 size-[600px] -translate-1/2 rounded-full bg-emerald-400/25 blur-3xl dark:bg-emerald-500/15" />
-      <div class="animate-float-delayed absolute top-1/3 -right-25 size-[400px] rounded-full bg-violet-400/20 blur-3xl dark:bg-violet-500/10" />
-      <div class="animate-float absolute -bottom-25 -left-25 size-[400px] rounded-full bg-sky-400/20 blur-3xl dark:bg-sky-500/10" />
+      <div class="absolute top-0 left-1/2 size-[600px] -translate-1/2 animate-float rounded-full bg-emerald-400/25 blur-3xl dark:bg-emerald-500/15" />
+      <div class="absolute top-1/3 -right-25 size-[400px] animate-float-delayed rounded-full bg-violet-400/20 blur-3xl dark:bg-violet-500/10" />
+      <div class="absolute -bottom-25 -left-25 size-[400px] animate-float rounded-full bg-sky-400/20 blur-3xl dark:bg-sky-500/10" />
     </div>
 
     <AppHeader />
