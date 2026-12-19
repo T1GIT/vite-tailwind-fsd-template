@@ -18,7 +18,7 @@ const { copied, copy } = useClipboard()
   >
     <span class="text-emerald-400">$</span>
     <span class="text-slate-100">{{ command.text }}</span>
-    <span class="hidden text-xs text-slate-500 sm:inline"># {{ command.label }}</span>
+    <span class="hidden text-xs text-slate-400 sm:inline"># {{ command.label }}</span>
     <span class="ml-auto text-slate-500 transition group-hover:text-slate-300">
       <svg
         v-if="copied"

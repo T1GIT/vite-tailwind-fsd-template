@@ -42,7 +42,7 @@ const bullets = [
           <span class="size-3 rounded-full bg-red-500/80" />
           <span class="size-3 rounded-full bg-yellow-500/80" />
           <span class="size-3 rounded-full bg-green-500/80" />
-          <span class="ml-2 text-xs text-slate-500">terminal — click to copy</span>
+          <span class="ml-2 text-xs text-slate-400">terminal</span>
         </div>
         <div class="space-y-1 p-3 font-mono text-sm">
           <CopyCommandButton
