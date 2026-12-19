@@ -13,6 +13,8 @@
 [![Node](https://img.shields.io/badge/Node-24-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)](https://nodejs.org)
 [![License](https://img.shields.io/badge/license-MIT-black?style=flat-square)](./LICENSE)
 
+[![Netlify Status](https://api.netlify.com/api/v1/badges/8d0f4e97-4d9a-4b04-b093-fc791d6cb2ea/deploy-status)](https://app.netlify.com/projects/vite-tailwind-fsd-template/deploys)
+
 [Features](#-whats-inside) · [Quick start](#-quick-start) · [Structure](#-project-structure) · [Scripts](#-scripts) · [Configuration](#-configuration) · [Checklist](#-before-you-publish)
 
 </div>
