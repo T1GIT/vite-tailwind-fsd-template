@@ -27,7 +27,7 @@
 <tr>
 <td width="50%">
 
-**⚡ Vue 3.5 + Vapor**
+**⚡ Vue 3.5**
 
 Composition API with `<script setup>`. Vapor mode is enabled in `@vitejs/plugin-vue`; Options API and reactive props destructure are turned off.
 
@@ -529,7 +529,7 @@ Issues and pull requests are welcome. Please keep the FSD layer boundaries intac
 
 ## 📄 License
 
-[MIT](./LICENSE) © Your Name
+[MIT](./LICENSE) © Derbin Dmitriy
 
 ---
 
