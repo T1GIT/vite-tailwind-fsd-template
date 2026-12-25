@@ -11,6 +11,9 @@ minimumReleaseAgeExclude:
   - '@vue/runtime-dom@3.5.48'
   - '@vue/shared@3.5.48'
 
+allowedDeprecatedVersions:
+  glob: '*'
+
 trustPolicy: no-downgrade
 trustPolicyExclude:
   - '@trickfilm400/rollup-plugin-off-main-thread@3.0.0-pre1'
