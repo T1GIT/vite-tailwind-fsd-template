@@ -137,6 +137,11 @@ export default defineConfig(({ mode }) => {
         mode !== 'test' && pwa({
           registerType: 'autoUpdate',
           injectRegister: 'script-defer',
+          generateSW: {
+            globPatterns: [
+              '**/*.{js,css,html,svg,png,woff2,ico}',
+            ],
+          },
           manifest: {
             name: 'vite-tailwind-fsd-template',
             short_name: 'Template',
