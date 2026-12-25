@@ -138,6 +138,9 @@ export default defineConfig(({ mode }) => {
             ],
           },
           manifest: {
+            name: 'vite-tailwind-fsd-template',
+            short_name: 'Template',
+            description: 'Vue 3 + Vite + Tailwind CSS v4 + Feature-Sliced Design',
             theme_color: '#10b981',
             icons: [
               {

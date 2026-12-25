@@ -1,6 +1,5 @@
 {
   "name": "vite-tailwind-fsd-template",
-  "description": "Vue 3 + Vite + Tailwind CSS v4 + Feature-Sliced Design",
   "type": "module",
   "version": "0.0.0",
   "private": true,
