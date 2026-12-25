@@ -2,13 +2,13 @@ import path from 'node:path'
 import process from 'node:process'
 import { ValidateEnv as validateEnv } from '@julr/vite-plugin-validate-env'
 import tailwindcss from '@tailwindcss/vite'
+import { VitePWA as pwa } from '@unplugin-pwa/vite'
 import vue from '@vitejs/plugin-vue'
 import sonda from 'sonda/vite'
 import autoImport from 'unplugin-auto-import/vite'
 import { defineConfig, loadEnv } from 'vite'
 import { imagetools } from 'vite-imagetools'
 import compression from 'vite-plugin-compression'
-import { VitePWA as pwa } from 'vite-plugin-pwa'
 import { qrcode } from 'vite-plugin-qrcode'
 import sitemap from 'vite-plugin-sitemap'
 import vueDevTools from 'vite-plugin-vue-devtools'
@@ -138,9 +138,6 @@ export default defineConfig(({ mode }) => {
             ],
           },
           manifest: {
-            name: 'vite-tailwind-fsd-template',
-            short_name: 'Template',
-            description: 'Vue 3 + Vite + Tailwind CSS v4 + Feature-Sliced Design',
             theme_color: '#10b981',
             icons: [
               {
