@@ -60,6 +60,11 @@ export default defineConfig(({ mode }) => {
       },
     },
 
+    test: {
+      environment: 'happy-dom',
+      passWithNoTests: true,
+    },
+
     plugins: [
       // LIB
       [
@@ -80,7 +85,7 @@ export default defineConfig(({ mode }) => {
           defaultImport: 'component',
         }),
 
-        webfontDownload(
+        mode !== 'test' && webfontDownload(
           [
             'https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&display=swap',
           ],
@@ -95,11 +100,11 @@ export default defineConfig(({ mode }) => {
 
       // DEV
       [
-        vueDevTools({
+        mode !== 'test' && vueDevTools({
           launchEditor: 'webstorm',
         }),
 
-        qrcode({
+        mode !== 'test' && qrcode({
           filter: url => url.startsWith('192.168.'),
         }),
 
@@ -115,7 +120,7 @@ export default defineConfig(({ mode }) => {
           dts: 'imports.d.ts',
         }),
 
-        validateEnv({
+        mode !== 'test' && validateEnv({
           validator: 'standard',
           schema: {
             VITE_DEPLOY_URL: z.url(),
@@ -129,14 +134,9 @@ export default defineConfig(({ mode }) => {
 
       // SEO
       [
-        pwa({
+        mode !== 'test' && pwa({
           registerType: 'autoUpdate',
           injectRegister: 'script-defer',
-          workbox: {
-            globPatterns: [
-              '**/*.{js,css,html,svg,png,woff2,ico}',
-            ],
-          },
           manifest: {
             name: 'vite-tailwind-fsd-template',
             short_name: 'Template',
@@ -181,15 +181,15 @@ export default defineConfig(({ mode }) => {
           },
         }),
 
-        sitemap({
+        mode !== 'test' && sitemap({
           hostname: env.VITE_DEPLOY_URL,
         }),
 
-        compression({
+        mode !== 'test' && compression({
           algorithm: 'gzip',
         }),
 
-        imagetools({
+        mode !== 'test' && imagetools({
           defaultDirectives: () => new URLSearchParams({
             format: 'webp',
             lossless: 'true',
@@ -197,7 +197,7 @@ export default defineConfig(({ mode }) => {
           }),
         }),
 
-        sonda({
+        mode !== 'test' && sonda({
           format: ['json', 'html'],
           gzip: true,
           sources: true,
