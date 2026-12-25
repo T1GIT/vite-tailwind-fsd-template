@@ -1,4 +1,3 @@
-import path from 'node:path'
 import process from 'node:process'
 import { ValidateEnv as validateEnv } from '@julr/vite-plugin-validate-env'
 import tailwindcss from '@tailwindcss/vite'
@@ -55,9 +54,7 @@ export default defineConfig(({ mode }) => {
     },
 
     resolve: {
-      alias: {
-        '@': path.resolve(import.meta.dirname, './src'),
-      },
+      tsconfigPaths: true,
     },
 
     test: {
