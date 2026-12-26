@@ -5,6 +5,7 @@ import { VitePWA as pwa } from '@unplugin-pwa/vite'
 import vue from '@vitejs/plugin-vue'
 import sonda from 'sonda/vite'
 import autoImport from 'unplugin-auto-import/vite'
+import type { UserConfig } from 'vite'
 import { loadEnv } from 'vite'
 import { imagetools } from 'vite-imagetools'
 import compression from 'vite-plugin-compression'
@@ -114,7 +115,6 @@ export default defineConfig(({ mode }) => {
             'vue',
             'vue-router',
             'vue-i18n',
-            'vitest',
             'pinia',
             '@vueuse/core',
           ],
@@ -211,5 +211,5 @@ export default defineConfig(({ mode }) => {
         }),
       ],
     ],
-  }
+  } satisfies UserConfig
 })

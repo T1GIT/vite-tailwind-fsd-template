@@ -1,3 +1,6 @@
+allowedDeprecatedVersions:
+  glob: '*'
+
 minimumReleaseAgeExcludePrune: true
 minimumReleaseAgeExclude:
   - '@vue/compiler-dom@3.5.48'
@@ -10,9 +13,6 @@ minimumReleaseAgeExclude:
   - '@vue/runtime-core@3.5.48'
   - '@vue/runtime-dom@3.5.48'
   - '@vue/shared@3.5.48'
-
-allowedDeprecatedVersions:
-  glob: '*'
 
 trustPolicy: no-downgrade
 trustPolicyExclude:
