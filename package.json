@@ -12,8 +12,9 @@
     "eslint:fix": "eslint --fix",
     "eslint:inspect": "eslint-config-inspector",
     "tsc:check": "vue-tsc",
-    "test:check": "vitest",
-    "test:watch": "vitest",
+    "test:check": "vitest run",
+    "test:coverage": "vitest run --coverage",
+    "test:watch": "vitest watch",
     "check": "run-p *:check"
   },
   "dependencies": {
@@ -30,6 +31,7 @@
     "@tailwindcss/vite": "~4.3.5",
     "@unplugin-pwa/vite": "~0.0.13",
     "@vitejs/plugin-vue": "~6.1.1",
+    "@vitest/coverage-v8": "5.1.2",
     "@vue/test-utils": "~2.6.0",
     "eslint": "~10.17.0",
     "eslint-plugin-format": "~2.0.1",

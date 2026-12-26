@@ -5,7 +5,7 @@ import { VitePWA as pwa } from '@unplugin-pwa/vite'
 import vue from '@vitejs/plugin-vue'
 import sonda from 'sonda/vite'
 import autoImport from 'unplugin-auto-import/vite'
-import { defineConfig, loadEnv } from 'vite'
+import { loadEnv } from 'vite'
 import { imagetools } from 'vite-imagetools'
 import compression from 'vite-plugin-compression'
 import { qrcode } from 'vite-plugin-qrcode'
@@ -13,6 +13,7 @@ import sitemap from 'vite-plugin-sitemap'
 import vueDevTools from 'vite-plugin-vue-devtools'
 import webfontDownload from 'vite-plugin-webfont-dl'
 import svgLoader from 'vite-svg-loader'
+import { defineConfig } from 'vitest/config'
 import { z } from 'zod/mini'
 
 export default defineConfig(({ mode }) => {
@@ -20,12 +21,12 @@ export default defineConfig(({ mode }) => {
 
   return {
     server: {
-      port: 5555,
+      port: 5000,
       host: true,
     },
 
     preview: {
-      port: 4444,
+      port: 5000,
       host: true,
     },
 
@@ -60,6 +61,9 @@ export default defineConfig(({ mode }) => {
     test: {
       environment: 'happy-dom',
       passWithNoTests: true,
+      coverage: {
+        include: ['src/**/*.{ts,tsx,vue}'],
+      },
     },
 
     plugins: [
