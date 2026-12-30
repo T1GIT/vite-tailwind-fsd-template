@@ -22,12 +22,12 @@ export default defineConfig(({ mode }) => {
 
   return {
     server: {
-      port: 6000,
+      port: 3000,
       host: true,
     },
 
     preview: {
-      port: 6000,
+      port: 3000,
       host: true,
     },
 
